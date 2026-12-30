@@ -1,0 +1,23 @@
+Student_ID,Name,Department,Gender,Age,Attendance,Assignments_Completed,Midterm,Exam_Marks,Study_Hours,Satisfaction,Eligibility
+101,Ananya,Comp Sci Eng,Female,20,92,18,42,78,12,4,ELIGIBLE
+102,Rahul,ECE,Male,21,85,16,38,72,8,5,ELIGIBLE
+103,Priya,Comp Sci Eng,Female,20,95,19,45,88,9,3,ELIGIBLE
+104,Arjun,EEE,Male,22,78,14,32,65,20,3,NOT ELIGIBLE
+105,Sneha,IT,Female,21,89,17,40,81,7,4,ELIGIBLE
+106,Vikash,Comp Sci Eng,Male,20,91,18,41,85,19,5,ELIGIBLE
+107,Neha,ECE,Female,22,82,15,35,70,17,3,NOT ELIGIBLE
+108,Amit,IT,Male,21,88,17,39,76,8,4,ELIGIBLE
+109,Riya,Comp Sci Eng,Female,20,97,20,47,92,9,5,ELIGIBLE
+110,Karan,EEE,Male,23,74,13,30,61,16,2,NOT ELIGIBLE
+111,Pooja,IT,Female,21,86,16,37,74,15,4,ELIGIBLE
+112,Rohit,ECE,Male,22,80,14,34,68,12,5,NOT ELIGIBLE
+113,Meera,Comp Sci Eng,Female,20,93,19,44,86,6,3,ELIGIBLE
+114,Suresh,IT,Male,23,76,15,31,63,19,2,NOT ELIGIBLE
+115,Kavya,EEE,Female,22,90,18,43,82,12,5,ELIGIBLE
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
