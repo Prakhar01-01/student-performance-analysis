@@ -31,3 +31,8 @@ df["Exam_Marks"].plot(kind="hist")
 plt.show()
 df["Department"].value_counts().plot(kind = "pie")
 plt.show()
+# Department with highest average exam marks
+dept_avg = df.groupby("Department")["Exam_Marks"].mean()
+
+print("Department with highest average marks:", dept_avg.idxmax())
+print("Highest department average:", dept_avg.max())
